@@ -22,6 +22,7 @@ const recipes = defineCollection({
       }),
     ),
     instructions: z.array(z.string()),
+    additionalImages: z.array(z.object({ image: z.string(), imageAlt: z.string() })).optional(),
     instructionImages: z.array(z.object({ image: z.string(), imageAlt: z.string() })).optional(),
   }).refine((recipe) => !recipe.instructionImages || recipe.instructionImages.length === recipe.instructions.length, {
     message: "Provide one instruction image for each step when instructionImages is present",

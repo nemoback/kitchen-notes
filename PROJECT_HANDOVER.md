@@ -47,7 +47,7 @@ The user removed servings controls and automatic ingredient scaling everywhere. 
 
 Recipe pages show a photo, description, preparation/cooking/total times, ingredients, numbered instructions, optional step photos, and editorial Markdown body. Content schema is `src/content.config.ts`.
 
-There are currently seven recipes in each of three languages (21 Markdown files):
+There are currently eight recipes in each of three languages (24 Markdown files):
 
 - `creamy-tomato-pasta`
 - `apple-lattice-pie`
@@ -56,6 +56,7 @@ There are currently seven recipes in each of three languages (21 Markdown files)
 - `lemony-green-salad`
 - `spaghetti-bolognese`
 - `linzer-cookies`
+- `honey-gingerbread-cookies`
 
 The user explicitly removed these recipes from all languages: slow-roasted tomato soup, crispy mushroom toast, Sunday buttermilk pancakes, pear and almond tart. Some unused image assets may remain; do not recreate the recipes simply because their images exist.
 
@@ -160,3 +161,11 @@ Compared all linked imports: apple lattice pie (Delo Vkusa), spaghetti Bolognese
 Procedural details and tips are complete in independently worded instructions for the two linked Russian sources; do not describe them as verbatim copies. The audit concerns recipe preparation, not unrelated source-page history, advertising, user comments, or nutrition widgets. Source links and author/photo credits remain present.
 
 Audit validation: ingredient blocks unchanged across all nine imported-language entries; expected 12/8/3 step counts and all local photo references present; Linzer files unchanged; Astro diagnostics returned zero errors/warnings/hints, four existing tests passed, and a fresh Pages build produced 27 pages without duplicate-content cache warnings.
+
+## Recipe addition — honey gingerbread cookies, 2026-12-14
+
+Added `honey-gingerbread-cookies` from https://fresh.iprima.cz/recepty/mekke-vanocni-pernicky-s-medem in Czech, English, and Russian. Preserved all five procedural stages and details: melting/mixing butter and honey, foamy eggs/sugar and gradual beating; sifted flour with soda/spices/Dutch cocoa added spoonwise; smooth dough and at least 30 minutes chilling; halving, floured rolling, 3 mm thickness and parchment; 170°C, 10–12 minutes by size, optional hot egg wash using silicone/feather brush, then cooling; icing with twice-sifted sugar, gradual beating, starch/lemon, adjustment by egg size/stiffness, lemon thinning, fine piping tip. Preserve 2–4 heaped tbsp honey and approximately 150–200 g icing sugar ranges as ingredient text because the schema's numeric amount cannot represent a range. Dough sugar (140 g) remains separate. Salt is retained among icing ingredients with an explicit note that the source does not specify when to add it.
+
+Includes all source decoration alternatives (Christmas/winter stamps, almond/walnut before baking, avoiding extra sugar or two hours piping), immediate softness, no long maturing period, last-Advent-Sunday suitability, and decorating with children. Time display totals the source's 90 minutes using an explicitly estimated 78/12 prep/bake split including 30-minute chill; extra cooling/decorating and per-tray baking are explained. Credits preserve Lucie/Nesto, the listed source Krásné Vánoce/Fragment, and photo credit Kouzelné Vánoce without silently conflating those titles.
+
+Both finished-cookie photos are local. The recipe has no step photographs. Optional `additionalImages` frontmatter is now schema-validated and displayed after the numbered method with the existing responsive rounded photo styling; do not mislabel extra finished-dish photos as procedural step images.

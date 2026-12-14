@@ -6,7 +6,7 @@ import { messages, localizedPath, categoryLabel } from '../i18n';
 interface Props { recipe: CollectionEntry<'recipes'>; }
 const { recipe } = Astro.props;
 const { Content } = await render(recipe);
-const { title, description, image, imageAlt, category, tags, prepTime, cookTime, ingredients, instructions, instructionImages, language } = recipe.data;
+const { title, description, image, imageAlt, category, tags, prepTime, cookTime, ingredients, instructions, instructionImages, additionalImages, language } = recipe.data;
 const t = messages[language];
 const labels = {
   home: t.home, recipes: t.recipes, prep: t.prep, cook: t.cook, total: t.total, minutes: t.minutes,
@@ -37,6 +37,7 @@ const recipeJsonLd = {
       <article class="method-panel"><div class="panel-heading method-heading"><div><div class="eyebrow">{labels.takeTime}</div><h2>{labels.method}</h2></div><span class="method-count">{String(instructions.length).padStart(2, '0')} {labels.steps}</span></div>
         <div class="recipe-prose"><Content /></div>
         <ol class="method-list">{instructions.map((instruction, i) => <li><span class="step-number">{String(i + 1).padStart(2, '0')}</span><div class="method-step"><p>{instruction}</p>{instructionImages?.[i] && <img class="step-photo" src={assetPath(instructionImages[i].image)} alt={instructionImages[i].imageAlt} loading="lazy" decoding="async" width="690" height="430" />}</div></li>)}</ol>
+        {additionalImages?.map((photo) => <img class="step-photo" src={assetPath(photo.image)} alt={photo.imageAlt} loading="lazy" decoding="async" />)}
         <div class="recipe-endnote"><span aria-hidden="true">✳</span><p>{labels.endnote}</p></div>
       </article>
     </div>
