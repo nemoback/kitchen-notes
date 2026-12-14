@@ -39,6 +39,10 @@ A scroll-position workaround remains in `BaseLayout.astro` for an earlier issue 
 
 ### Recipes
 
+#### Recipe completeness — required
+
+When adding or updating recipes, do not shorten, summarize, skip, or silently remove any preparation instructions or details. Preserve the full sequence and all quantities, temperatures, timings, resting/chilling periods, techniques, cautions, tips, and explanations. Keep the complete original-language method when the user supplies it; provide complete, faithful Czech, English, and Russian versions without losing detail. Preserve available recipe and step photos with the correct steps and source credits. Do not invent missing instructions or present an abridged method as complete. If any source material is inaccessible or cannot be included, explain what is missing instead of silently omitting it. This rule applies to all future recipe imports, not only Linzer cookies.
+
 The user removed servings controls and automatic ingredient scaling everywhere. **Do not add servings buttons or scaling back.** Ingredient quantities are static.
 
 Recipe pages show a photo, description, preparation/cooking/total times, ingredients, numbered instructions, optional step photos, and editorial Markdown body. Content schema is `src/content.config.ts`.
@@ -140,3 +144,7 @@ Added `linzer-cookies` (Linecké cukroví) in Czech, English, and Russian from h
 ### Full method correction — 2026-12-14
 
 The user supplied the complete three-step Czech Linzer-cookie method and asked that it not be omitted. Replaced the initial condensed six-step version with that exact user-provided Czech text and complete English/Russian translations. All details are retained, including discarding coarse sifted particles, hand mixing and transferring crumbs to the board, perfectly smooth non-sticky dough, cold portions, icing sugar instead of flour when rerolling, the tenderness/crust explanation, increasing sweetness on rerolling, uneven baking times, and filling after a few days. Do not silently shorten recipe methods or omit explanatory preparation details in future imports; preserve the full method with faithful translations when the user supplies it.
+
+### Standing completeness rule — 2026-12-14
+
+The user explicitly instructed that future recipe additions must never shorten or skip any preparation instructions and must retain all details. This is now a required rule in `AGENTS.md` and the Recipes section of this handover, applying to every future import and all three translations.
