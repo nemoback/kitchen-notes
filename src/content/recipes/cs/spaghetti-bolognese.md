@@ -23,14 +23,14 @@ ingredients:
   - {"item": "Oregano, petržel a bazalka podle chuti"}
   - {"item": "Sůl a mletý černý pepř podle chuti"}
 instructions:
-  - "Oloupejte cibuli a česnek. Cibuli nakrájejte nadrobno, česnek rozmáčkněte a nasekejte."
-  - "Na rozehřátém olivovém oleji opékejte cibuli a česnek při střední teplotě dozlatova."
-  - "Přidejte mleté maso. Opékejte 10 minut, míchejte a rozdělujte hrudky."
-  - "Papriky zbavte semen a přepážek. Dužinu nakrájejte na kostičky a opékejte s masem dalších 5 minut."
-  - "Rajčata oloupejte a rozmixujte. Přidejte je k masu, osolte, opepřete a ochuťte bylinkami. Na mírném ohni duste 20 minut."
-  - "Přiveďte osolenou vodu k varu. Celé špagety postupně ponořujte, jak měknou. Vařte přibližně 10 minut podle návodu na obalu."
-  - "Špagety slijte a neproplachujte. Podle chuti zakápněte trochou olivového oleje."
-  - "Promíchejte špagety s omáčkou a společně prohřejte. Posypte sýrem a ihned podávejte."
+  - "Začněte omáčkou. Oloupejte cibuli a česnek. Cibuli nejprve rozpulte a potom nakrájejte na drobné kostičky. Stroužky česneku rozmáčkněte plochou stranou nože a nasekejte."
+  - "Ve velké pánvi rozehřejte olivový olej. Přidejte cibuli a česnek a za míchání opékejte na středním ohni do lehce zlatavé barvy."
+  - "K cibuli a česneku přidejte mleté maso. Opékejte na středním ohni 10 minut; míchejte vidličkou a maso rozdělujte, aby nevznikaly hrudky."
+  - "Papriky zbavte semen a vnitřních přepážek. Dužinu nakrájejte na malé kostičky, přidejte k masu a za míchání opékejte dalších 5 minut. Dávejte pozor, aby se paprika nepřipálila."
+  - "Rajčata oloupejte a rozmixujte při vysokých otáčkách. Přilijte je k masu se zeleninou. Osolte, opepřete a ochuťte bylinkami podle chuti; na mírném ohni duste 20 minut."
+  - "Ve velkém hrnci přiveďte vodu k varu a lehce ji osolte. Špagety vkládejte celé, bez lámání; postupně je ponořujte, jak část ve vodě měkne. Vařte 10 minut."
+  - "Uvařené špagety přesuňte do cedníku a nechte odkapat. Neproplachujte je: omáčka tak lépe přilne k těstovinám. Podle chuti vmíchejte 1 lžíci olivového oleje."
+  - "Špagety vložte do pánve s omáčkou, promíchejte a společně prohřejte. Rozdělte na talíře, posypte nastrouhaným tvrdým sýrem a ihned podávejte."
 instructionImages:
   - {"image": "/images/recipes/spaghetti-bolognese-step-1.webp", "imageAlt": "Nakrájená cibule a česnek"}
   - {"image": "/images/recipes/spaghetti-bolognese-step-2.webp", "imageAlt": "Opékání cibule a česneku"}
@@ -45,3 +45,9 @@ instructionImages:
 Upraveno podle receptu [„Спагетти Болоньезе“](https://www.gastronom.ru/recipe/22114/spagetti-boloneze) od Natalie Gladčenko na Gastronom.ru. Fotografie: vydavatelství Gastronom (ООО «Издательский дом «Гастроном»). Postup je převyprávěn pro KitchenNotes.
 
 Zdroj uvádí celkovou dobu 1 hodina. Rozdělení na 10 minut přípravy a 50 minut vaření je orientační. Olej přidaný po slití těstovin je volitelný.
+
+### Další tipy ze zdroje
+
+Pro výraznější paprikovou chuť papriky neopékejte. Syrové je nakrájejte nadrobno, rozmixujte s konzervovanými rajčaty a směs přidejte k masu místo běžného kroku opékání paprik.
+
+Masová omáčka se hodí také mezi vrstvy lasagní společně s bešamelem. Volitelná 1 lžíce olivového oleje po slití špaget je navíc ke 2 lžícím určeným k opékání.

@@ -20,18 +20,18 @@ ingredients:
   - { amount: 150, unit: "g", item: "cukru — náplň" }
   - { amount: 40, unit: "ml", item: "rostlinného oleje" }
 instructions:
-  - "Z jablek odstraňte jádřince a nakrájejte je. Slupku můžete ponechat."
-  - "Rozehřejte olej. Jablka duste pod pokličkou na mírném ohni: letní a podzimní 5–8 minut, zimní 10–15. Nerozvařte je na kaši."
-  - "Odstavte a vmíchejte cukr určený do náplně."
-  - "Utřete máslo s cukrem na těsto a přidejte zakysanou smetanu."
-  - "Prosátou mouku smíchejte s práškem do pečiva a přidejte k máslové směsi."
-  - "Rychle zpracujte měkké těsto; nehněťte dlouho."
-  - "Formu o průměru 20 cm vyložte pečicím papírem. U nerozevírací formy pod něj dejte dva pruhy papíru pro vytažení koláče."
-  - "Troubu předehřejte na 180 °C. Třetinu těsta odložte; zbytek rozválejte a vyložte jím dno i boky formy."
-  - "Rozprostřete jablečnou náplň."
-  - "Zbylé těsto rozválejte na tloušťku 5 mm a nakrájejte na proužky široké 1 cm. Vytvořte mřížku a okraje přitlačte vidličkou."
-  - "Pečte 35–40 minut dozlatova; dobu přizpůsobte své troubě."
-  - "Podávejte teplý nebo vychladlý."
+  - "Z jablek odstraňte jádřince. Slupku podle chuti ponechte nebo oloupejte a dužinu nakrájejte na malé kousky."
+  - "Na pánvi rozehřejte rostlinný olej; můžete jej nahradit máslem. Přidejte jablka, přiklopte a na mírném ohni duste doměkka. Doba závisí na odrůdě: letní a podzimní jablka zpravidla potřebují 5–8 minut, zimní 10–15 minut. Kousky mají změknout, ale nesmějí se rozvařit na pyré."
+  - "Vypněte ohřev. Do změklých jablek vmíchejte cukr určený do náplně."
+  - "Utřete máslo s cukrem na těsto. Přidejte zakysanou smetanu a směs znovu promíchejte."
+  - "Pšeničnou mouku prosejte. Spolu s práškem do pečiva ji přidejte k máslové směsi a spojte v těsto."
+  - "Hněťte jen krátce: křehké těsto se nemá dlouho zpracovávat rukama. Výsledkem má být měkké těsto."
+  - "Formu o průměru 20 cm vyložte pečicím papírem. Pokud nemá odnímatelné boky, vložte pod hlavní papír dva pruhy jako na fotografii; pomohou hotový koláč vytáhnout."
+  - "Zapněte troubu na 180 °C. Třetinu těsta odložte na mřížku. Větší část rozválejte, přeneste do formy a vytvarujte okraje až do výšky jejích stěn."
+  - "Na těstový základ naneste jablečnou náplň."
+  - "Odloženou třetinu těsta rozválejte na plát silný 0,5 cm. Nožem nebo rádýlkem nakrájejte proužky široké 1 cm a přes náplň z nich sestavte mřížku. Po celém obvodu přitlačte zuby vidličky, aby se proužky spojily s okrajem těsta."
+  - "Pečte dozlatova přibližně 35–40 minut. Konečnou dobu přizpůsobte své troubě."
+  - "Koláč podávejte teplý nebo jej před podáváním nechte zcela vychladnout."
 instructionImages:
   - { image: "/images/recipes/apple-lattice-pie-step-1.jpg", imageAlt: "Nakrájená jablka" }
   - { image: "/images/recipes/apple-lattice-pie-step-2.jpg", imageAlt: "Dušení jablek" }
@@ -47,6 +47,10 @@ instructionImages:
   - { image: "/images/recipes/apple-lattice-pie-step-12.jpg", imageAlt: "Kousek koláče" }
 ---
 
-Objem sklenice není ve zdroji uveden.
-
 Podle [receptu Jeleny Chramovové — Delo Vkusa](https://delo-vcusa.ru/recept/yablochnyj-pirog-s-reshetkoj/). Fotografie: Delo Vkusa. Postup je převyprávěn vlastními slovy.
+
+### Varianty náplně podle zdroje
+
+Volitelně přidejte mletou skořici, vanilin, opražené ořechy, višně, maliny nebo rybíz. Zdroj množství těchto přísad neurčuje. Podzimní jablka mají v sezóně obzvlášť výraznou vůni.
+
+Objem sklenice pro mouku není ve zdroji určen. Časový přehled uvádí 35 minut vaření, ale krok pečení rozmezí 35–40 minut; řiďte se svou troubou a zlatavou barvou.

@@ -148,3 +148,15 @@ The user supplied the complete three-step Czech Linzer-cookie method and asked t
 ### Standing completeness rule — 2026-12-14
 
 The user explicitly instructed that future recipe additions must never shorten or skip any preparation instructions and must retain all details. This is now a required rule in `AGENTS.md` and the Recipes section of this handover, applying to every future import and all three translations.
+
+## Linked-recipe completeness audit — 2026-12-14
+
+Compared all linked imports: apple lattice pie (Delo Vkusa), spaghetti Bolognese (Gastronom), and the already-restored Linzer cookies (Prima Fresh/user-provided Czech method). The apple and Bolognese imports had preserved their step counts and photographs but shortened the instructions and omitted some details and tips. Corrected both recipes in Czech, English, and Russian without changing ingredient quantities or the step/photo alignment.
+
+- Apple pie: restored the optional butter-for-oil substitution, small apple pieces, mixing again after sour cream, avoiding prolonged hand handling, form-height sides, knife/pastry-wheel cutting and joining lattice to rim, full cooling option, and optional cinnamon/vanillin/toasted-nut/cherry/raspberry/currant filling variations. Retained apple-variety timings, 20 cm tin, lifting strips, reserved third, 0.5 cm thickness, 1 cm strips, 180°C, 35–40-minute bake, and 12 photos. Clarified the source's 35-minute summary versus 35–40-minute method and unspecified flour-glass volume.
+- Bolognese: restored halving the onion, crushing garlic with the knife flat, large pan and saucepan, stirring/medium heat, using a fork to separate mince, finely dicing peppers and preventing burning, high-speed tomato blending, gradual whole-spaghetti immersion, draining fully, why not to rinse, the precise optional extra 1 tbsp oil, plating and immediate serving. Added the source's raw-pepper/tomato blending alternative for stronger pepper flavour and the lasagne/béchamel use. Retained all ingredient quantities, 10/5/20/10-minute stages, 8 photos, and the disclosed estimated preparation/cooking time split.
+- Linzer cookies: the three original Czech steps supplied by the user and complete English/Russian translations remain intact from the previous correction; no new edits were required.
+
+Procedural details and tips are complete in independently worded instructions for the two linked Russian sources; do not describe them as verbatim copies. The audit concerns recipe preparation, not unrelated source-page history, advertising, user comments, or nutrition widgets. Source links and author/photo credits remain present.
+
+Audit validation: ingredient blocks unchanged across all nine imported-language entries; expected 12/8/3 step counts and all local photo references present; Linzer files unchanged; Astro diagnostics returned zero errors/warnings/hints, four existing tests passed, and a fresh Pages build produced 27 pages without duplicate-content cache warnings.
