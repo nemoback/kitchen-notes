@@ -1,6 +1,6 @@
 # KitchenNotes — project handover
 
-Last updated: 2026-10-15. Read this together with `AGENTS.md` before working on the project. This is a maintained summary of project decisions, not a verbatim chat transcript. Check the actual code and Git history for exact implementation details.
+Last updated: 2026-12-14. Read this together with `AGENTS.md` before working on the project. This is a maintained summary of project decisions, not a verbatim chat transcript. Check the actual code and Git history for exact implementation details.
 
 ## Project and user intent
 
@@ -43,7 +43,7 @@ The user removed servings controls and automatic ingredient scaling everywhere. 
 
 Recipe pages show a photo, description, preparation/cooking/total times, ingredients, numbered instructions, optional step photos, and editorial Markdown body. Content schema is `src/content.config.ts`.
 
-There are currently six recipes in each of three languages (18 Markdown files):
+There are currently seven recipes in each of three languages (21 Markdown files):
 
 - `creamy-tomato-pasta`
 - `apple-lattice-pie`
@@ -51,6 +51,7 @@ There are currently six recipes in each of three languages (18 Markdown files):
 - `herb-roasted-salmon`
 - `lemony-green-salad`
 - `spaghetti-bolognese`
+- `linzer-cookies`
 
 The user explicitly removed these recipes from all languages: slow-roasted tomato soup, crispy mushroom toast, Sunday buttermilk pancakes, pear and almond tart. Some unused image assets may remain; do not recreate the recipes simply because their images exist.
 
@@ -131,3 +132,7 @@ Added `spaghetti-bolognese` in Czech, English, and Russian, adapted from https:/
 ## Direct-to-main workflow — 2026-10-15
 
 The user explicitly asked to stop requesting PR approvals and to commit directly to the primary branch for future requested changes. The actual branch is `main`, not `master`; retain that name. Synchronize it, make the requested change, commit, and push to `origin/main`. Automatic Pages deployment is part of this authorization. Do not ask again for routine commits, pushes, merges, or publishing of requested website changes. Use a branch/PR only when the user explicitly asks. This supersedes older PR/approval guidance in previous chats and commits.
+
+## Recipe addition — 2026-12-14
+
+Added `linzer-cookies` (Linecké cukroví) in Czech, English, and Russian from https://fresh.iprima.cz/recepty/linecke-cukrovi, credited to Tereza Boušková / Foodlover.cz via Prima Fresh. Includes the source cover photo locally, ingredient quantities, and a rewritten method; the source has no step photographs. Preserve the icing-sugar rolling surface, at-least-one-hour dough chill, 180°C/about-ten-minute baking, and several-day rest before filling with redcurrant jam. The time display uses an explicitly estimated 80-minute preparation (including 60 minutes chilling) and 10-minute bake per tray; cooling and multi-day resting are excluded and explained in each translation. The source’s ambiguous 60-minute overall label is disclosed. Vanilla sugar stays one packet, with no invented gram weight.
