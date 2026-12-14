@@ -169,3 +169,11 @@ Added `honey-gingerbread-cookies` from https://fresh.iprima.cz/recepty/mekke-van
 Includes all source decoration alternatives (Christmas/winter stamps, almond/walnut before baking, avoiding extra sugar or two hours piping), immediate softness, no long maturing period, last-Advent-Sunday suitability, and decorating with children. Time display totals the source's 90 minutes using an explicitly estimated 78/12 prep/bake split including 30-minute chill; extra cooling/decorating and per-tray baking are explained. Credits preserve Lucie/Nesto, the listed source Krásné Vánoce/Fragment, and photo credit Kouzelné Vánoce without silently conflating those titles.
 
 Both finished-cookie photos are local. The recipe has no step photographs. Optional `additionalImages` frontmatter is now schema-validated and displayed after the numbered method with the existing responsive rounded photo styling; do not mislabel extra finished-dish photos as procedural step images.
+
+## Readability and typography — 2026-12-14
+
+The user requested larger, more readable typography throughout. Preserve the increased sizes: base body 18px, cooking instructions 20px desktop / 18px mobile, ingredients 18px, notes 18px in upright sans serif, card descriptions about 16–17px, readable controls/metadata. Body and control font sizes use rem units; headings retain Lora and body retains Work Sans/Source Sans 3. Keep the Lavender & Charcoal palette and existing logo style.
+
+Use generous leading, paragraph spacing, approximately 65-character reading measures, visible underlined source links, wrapping metadata/controls, and a single recipe-content column at tablet widths. Markdown prose descendants use :global selectors so note paragraphs/headings are actually styled. Desktop header search remains beside the language controls; the header changes to the full-width search row at 1024px to accommodate larger text. Follow W3C resize/text-spacing/visual-presentation guidance without claiming formal WCAG conformance from this visual update alone. Recipe text and quantities are unchanged.
+
+Numbered recipe instructions now precede the longer Markdown tips/source notes, keeping the cooking method easy to find without deleting any content. Mobile time summaries use three equal columns; long recipe titles scale to fit small screens.
