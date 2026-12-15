@@ -47,17 +47,15 @@ The user removed servings controls and automatic ingredient scaling everywhere. 
 
 Recipe pages show a photo, description, preparation/cooking/total times, ingredients, numbered instructions, optional step photos, and editorial Markdown body. Content schema is `src/content.config.ts`.
 
-There are currently seven recipes in each of three languages (21 Markdown files):
+There are currently five recipes in each of three languages (15 Markdown files):
 
-- `creamy-tomato-pasta`
 - `apple-lattice-pie`
-- `chickpea-coconut-curry`
 - `herb-roasted-salmon`
 - `spaghetti-bolognese`
 - `linzer-cookies`
 - `honey-gingerbread-cookies`
 
-The user explicitly removed these recipes from all languages: slow-roasted tomato soup, crispy mushroom toast, Sunday buttermilk pancakes, pear and almond tart, and lemony green salad (Zelený salát s citronovou zálivkou, removed 2026-12-15). Some unused image assets may remain; do not recreate the recipes simply because their images exist.
+The user explicitly removed these recipes from all languages: slow-roasted tomato soup, crispy mushroom toast, Sunday buttermilk pancakes, pear and almond tart, and lemony green salad (Zelený salát s citronovou zálivkou, removed 2026-12-15). Creamy tomato pasta (Těstoviny s krémovou rajčatovou omáčkou) and chickpea coconut curry (Cizrnové kari s kokosovým mlékem) were also removed in all three languages on 2026-12-15. Some unused image assets may remain; do not recreate the recipes simply because their images exist.
 
 The apple lattice pie was imported from https://delo-vcusa.ru/recept/yablochnyj-pirog-s-reshetkoj/. After an incomplete initial import, the user requested the original Russian language, all instructions, and step photos. Preserve the complete 12-step recipe and its 12 local step photographs in all three translations, along with source attribution where present. Do not replace it with a shortened sample recipe.
 
