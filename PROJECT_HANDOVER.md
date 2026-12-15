@@ -1,6 +1,6 @@
 # KitchenNotes — project handover
 
-Last updated: 2026-12-14. Read this together with `AGENTS.md` before working on the project. This is a maintained summary of project decisions, not a verbatim chat transcript. Check the actual code and Git history for exact implementation details.
+Last updated: 2026-12-15. Read this together with `AGENTS.md` before working on the project. This is a maintained summary of project decisions, not a verbatim chat transcript. Check the actual code and Git history for exact implementation details.
 
 ## Project and user intent
 
@@ -47,18 +47,17 @@ The user removed servings controls and automatic ingredient scaling everywhere. 
 
 Recipe pages show a photo, description, preparation/cooking/total times, ingredients, numbered instructions, optional step photos, and editorial Markdown body. Content schema is `src/content.config.ts`.
 
-There are currently eight recipes in each of three languages (24 Markdown files):
+There are currently seven recipes in each of three languages (21 Markdown files):
 
 - `creamy-tomato-pasta`
 - `apple-lattice-pie`
 - `chickpea-coconut-curry`
 - `herb-roasted-salmon`
-- `lemony-green-salad`
 - `spaghetti-bolognese`
 - `linzer-cookies`
 - `honey-gingerbread-cookies`
 
-The user explicitly removed these recipes from all languages: slow-roasted tomato soup, crispy mushroom toast, Sunday buttermilk pancakes, pear and almond tart. Some unused image assets may remain; do not recreate the recipes simply because their images exist.
+The user explicitly removed these recipes from all languages: slow-roasted tomato soup, crispy mushroom toast, Sunday buttermilk pancakes, pear and almond tart, and lemony green salad (Zelený salát s citronovou zálivkou, removed 2026-12-15). Some unused image assets may remain; do not recreate the recipes simply because their images exist.
 
 The apple lattice pie was imported from https://delo-vcusa.ru/recept/yablochnyj-pirog-s-reshetkoj/. After an incomplete initial import, the user requested the original Russian language, all instructions, and step photos. Preserve the complete 12-step recipe and its 12 local step photographs in all three translations, along with source attribution where present. Do not replace it with a shortened sample recipe.
 
