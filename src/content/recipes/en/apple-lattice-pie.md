@@ -4,7 +4,7 @@ description: "Shortcrust pastry with an apple filling and a golden lattice."
 image: "/images/recipes/apple-lattice-pie.jpg"
 imageAlt: "Finished apple lattice pie"
 category: "Dessert"
-tags: ["Vegetarian", "Baking"]
+tags: ["Baking"]
 prepTime: 15
 cookTime: 35
 language: "en"

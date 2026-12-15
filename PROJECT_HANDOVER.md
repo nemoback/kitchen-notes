@@ -59,6 +59,8 @@ The user explicitly removed these recipes from all languages: slow-roasted tomat
 
 The apple lattice pie was imported from https://delo-vcusa.ru/recept/yablochnyj-pirog-s-reshetkoj/. After an incomplete initial import, the user requested the original Russian language, all instructions, and step photos. Preserve the complete 12-step recipe and its 12 local step photographs in all three translations, along with source attribution where present. Do not replace it with a shortened sample recipe.
 
+The user removed the Vegetarian category/filter and its labels everywhere in Czech, English, and Russian on 2026-12-15. Do not reintroduce this classification when importing recipes. Removed its recipe tags, search aliases, filter option, and display translations; recipe methods and ingredients are unchanged.
+
 Available category buttons are drawn from canonical category/tag keys and hidden when no recipes match. Currently Breakfast is hidden because the breakfast recipe was removed. If a breakfast recipe is added it should appear automatically.
 
 ## Languages and routing

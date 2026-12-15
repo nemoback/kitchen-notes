@@ -7,7 +7,6 @@ language: "en"
 translationKey: "honey-gingerbread-cookies"
 category: "Dessert"
 tags:
-  - "Vegetarian"
   - "Baking"
 prepTime: 78
 cookTime: 12

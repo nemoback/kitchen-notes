@@ -5,7 +5,7 @@ image: "/images/recipes/apple-lattice-pie.jpg"
 imageAlt: "Готовый яблочный пирог"
 language: "ru"
 category: "Dessert"
-tags: ["Vegetarian", "Baking"]
+tags: ["Baking"]
 prepTime: 15
 cookTime: 35
 translationKey: "apple-lattice-pie"

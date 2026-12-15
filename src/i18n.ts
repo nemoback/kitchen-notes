@@ -119,9 +119,9 @@ const ru: typeof en = {
 
 export const messages = { cs, en, ru };
 const categoryLabels: Record<Language, Record<string, string>> = {
-  cs: { 'All recipes': 'Všechny recepty', Breakfast: 'Snídaně', Lunch: 'Oběd', Dinner: 'Večeře', Dessert: 'Dezerty', Vegetarian: 'Vegetariánské', Quick: 'Rychlé', Vegan: 'Veganské', Weekend: 'Víkend', Baking: 'Pečení', 'Gluten-free': 'Bez lepku', Gathering: 'Společné stolování', 'Comfort food': 'Domácí pohoda' },
-  en: { 'All recipes': 'All recipes', Breakfast: 'Breakfast', Lunch: 'Lunch', Dinner: 'Dinner', Dessert: 'Dessert', Vegetarian: 'Vegetarian', Quick: 'Quick', Vegan: 'Vegan', Weekend: 'Weekend', Baking: 'Baking', 'Gluten-free': 'Gluten-free', Gathering: 'Gathering', 'Comfort food': 'Comfort food' },
-  ru: { 'All recipes': 'Все рецепты', Breakfast: 'Завтрак', Lunch: 'Обед', Dinner: 'Ужин', Dessert: 'Десерты', Vegetarian: 'Вегетарианское', Quick: 'Быстро', Vegan: 'Веганское', Weekend: 'Выходной', Baking: 'Выпечка', 'Gluten-free': 'Без глютена', Gathering: 'Для компании', 'Comfort food': 'Домашний уют' },
+  cs: { 'All recipes': 'Všechny recepty', Breakfast: 'Snídaně', Lunch: 'Oběd', Dinner: 'Večeře', Dessert: 'Dezerty', Quick: 'Rychlé', Vegan: 'Veganské', Weekend: 'Víkend', Baking: 'Pečení', 'Gluten-free': 'Bez lepku', Gathering: 'Společné stolování', 'Comfort food': 'Domácí pohoda' },
+  en: { 'All recipes': 'All recipes', Breakfast: 'Breakfast', Lunch: 'Lunch', Dinner: 'Dinner', Dessert: 'Dessert', Quick: 'Quick', Vegan: 'Vegan', Weekend: 'Weekend', Baking: 'Baking', 'Gluten-free': 'Gluten-free', Gathering: 'Gathering', 'Comfort food': 'Comfort food' },
+  ru: { 'All recipes': 'Все рецепты', Breakfast: 'Завтрак', Lunch: 'Обед', Dinner: 'Ужин', Dessert: 'Десерты', Quick: 'Быстро', Vegan: 'Веганское', Weekend: 'Выходной', Baking: 'Выпечка', 'Gluten-free': 'Без глютена', Gathering: 'Для компании', 'Comfort food': 'Домашний уют' },
 };
 export function categoryLabel(language: Language, value: string) {
   return categoryLabels[language][value] ?? value;

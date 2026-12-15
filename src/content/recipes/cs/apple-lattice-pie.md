@@ -4,7 +4,7 @@ description: "Křehký koláč s jablečnou náplní a zlatavou mřížkou."
 image: "/images/recipes/apple-lattice-pie.jpg"
 imageAlt: "Hotový jablečný koláč"
 category: "Dessert"
-tags: ["Vegetarian", "Baking"]
+tags: ["Baking"]
 prepTime: 15
 cookTime: 35
 language: "cs"

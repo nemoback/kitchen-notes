@@ -7,7 +7,6 @@ language: "ru"
 translationKey: "linzer-cookies"
 category: "Dessert"
 tags:
-  - "Vegetarian"
   - "Baking"
 prepTime: 80
 cookTime: 10

@@ -14,7 +14,7 @@ const searchAliases = new Map(recipes.map(({ data }) => [data.translationKey, al
   .join(' ')]));
 const featured = recipes.find((recipe) => recipe.data.featured) ?? recipes[0];
 const sortedRecipes = [...recipes].sort((a,b) => Number(b.data.featured)-Number(a.data.featured));
-const categories = ['All recipes', 'Breakfast', 'Lunch', 'Dinner', 'Dessert', 'Vegetarian', 'Quick']
+const categories = ['All recipes', 'Breakfast', 'Lunch', 'Dinner', 'Dessert', 'Quick']
   .filter((category) => category === 'All recipes' || recipes.some(({ data }) => data.category === category || data.tags.includes(category)));
 ---
 <BaseLayout language={language}>
